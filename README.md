@@ -1,2 +1,2 @@
 # advent-of-code-go
-My atempt to learn go with advent of code
+My atempt to learn Go with advent of code
